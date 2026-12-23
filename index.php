@@ -1,8 +1,8 @@
 <?php
 declare(strict_types=1);
 
-// Name: Emmanuel Kwakye
-// Student ID: 22469001
+// Name: Papa Yaw Mensah Adonteng-Kissi
+// Student ID: 22453480
 // Question 4: Abstraction - Report Exporters
 
 interface Exportable
