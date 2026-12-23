@@ -1,4 +1,4 @@
-// Name: Emmanuel Kwakye | Student ID: 22469001 | Question 2
+// Name: Papa Yaw Mensah Adonteng-Kissi | Student ID: 22453480 | Question 2
 
 public class Taxi extends Vehicle {
     private boolean airConditioned;
