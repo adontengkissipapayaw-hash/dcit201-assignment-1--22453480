@@ -1,0 +1,116 @@
+```text
+DCIT 201 – JAVA ASSIGNMENT 1
+
+STUDENT NAME: Emmanuel Kwakye
+STUDENT ID: 22469001
+COURSE: DCIT 201
+
+PROJECT DESCRIPTION
+
+This project demonstrates four major Object-Oriented Programming (OOP) concepts using Java.
+
+The four concepts are:
+1. Encapsulation
+2. Inheritance
+3. Polymorphism
+4. Abstraction
+
+
+PROJECT STRUCTURE
+
+DCIT201-Assignment1/
+│
+├── q1-encapsulation/
+│   ├── MoMoWallet.java
+│   └── WalletTest.java
+│
+├── q2-inheritance/
+│   ├── Vehicle.java
+│   ├── Bus.java
+│   ├── Taxi.java
+│   ├── Motorcycle.java
+│   └── VehicleTest.java
+│
+├── q3-polymorphism/
+│   ├── Employee.java
+│   ├── FullTimeEmployee.java
+│   ├── PartTimeEmployee.java
+│   └── PayrollTest.java
+│
+├── q4-abstraction/
+│   ├── Notification.java
+│   ├── EmailNotification.java
+│   ├── SMSNotification.java
+│   ├── PushNotification.java
+│   └── NotificationTest.java
+│
+├── .gitignore
+└── README.md
+
+
+OOP CONCEPTS
+
+1. ENCAPSULATION
+Demonstrates data hiding by keeping class variables private and providing controlled access through methods.
+
+2. INHERITANCE
+Demonstrates how one class can inherit properties and methods from another class.
+
+3. POLYMORPHISM
+Demonstrates how different classes can provide different implementations of the same method.
+
+4. ABSTRACTION
+Demonstrates how abstract classes and methods hide implementation details while exposing essential features.
+
+
+REQUIREMENTS
+
+- Java Development Kit (JDK)
+- Java compiler
+- Command Prompt or Terminal
+- Visual Studio Code or another Java editor
+
+
+HOW TO COMPILE AND RUN
+
+Each question is independent and should be compiled separately.
+
+QUESTION 1: ENCAPSULATION
+
+cd q1-encapsulation
+javac *.java
+java WalletTest
+
+
+QUESTION 2: INHERITANCE
+
+cd q2-inheritance
+javac *.java
+java VehicleTest
+
+
+QUESTION 3: POLYMORPHISM
+
+cd q3-polymorphism
+javac *.java
+java PayrollTest
+
+
+QUESTION 4: ABSTRACTION
+
+cd q4-abstraction
+javac *.java
+java NotificationTest
+
+
+IMPORTANT NOTES
+
+- No package statements are used.
+- Each question has its own test class.
+- Each question can compile and run independently.
+- The .gitignore file excludes compiled Java class files (*.class).
+
+CONCLUSION
+
+This assignment demonstrates the practical application of the four fundamental Object-Oriented Programming concepts in Java.
+```
