@@ -1,4 +1,4 @@
-// Name: Emmanuel Kwakye | Student ID: 22469001 | Question 3
+// Name: Papa Yaw Adonteng-Kissi | Student ID: 22453480 | Question 3
 
 public class Intern extends Employee {
     public static final double STIPEND = 1200.0;

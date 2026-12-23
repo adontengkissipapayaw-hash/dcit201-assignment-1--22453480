@@ -1,4 +1,4 @@
-// Name: Emmanuel Kwakye | Student ID: 22469001 | Question 3
+// Name: Papa Yaw Adonteng-Kissi | Student ID: 22453480 | Question 3
 
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
