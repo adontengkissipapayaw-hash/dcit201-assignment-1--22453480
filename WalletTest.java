@@ -27,3 +27,75 @@ public class WalletTest {
         System.out.println("Kojo transactions: " + kojo.getTransactionCount());
     }
 }
+
+class MoMoWallet {
+    private static final double DAILY_LIMIT = 5000;
+
+    private final String ownerName;
+    private final String phoneNumber;
+    private String pin;
+    private double balance;
+    private double dailyOutflow;
+    private int transactionCount;
+
+    public MoMoWallet(String ownerName, String phoneNumber, String pin) {
+        if (ownerName == null || ownerName.trim().isEmpty()) {
+            throw new IllegalArgumentException("Owner name cannot be empty");
+        }
+        if (phoneNumber == null || !phoneNumber.matches("0\\d{9}")) {
+            throw new IllegalArgumentException("Phone number must contain 10 digits and start with 0");
+        }
+        if (pin == null || !pin.matches("\\d{4}")) {
+            throw new IllegalArgumentException("PIN must contain exactly 4 digits");
+        }
+        this.ownerName = ownerName;
+        this.phoneNumber = phoneNumber;
+        this.pin = pin;
+    }
+
+    public boolean deposit(double amount) {
+        if (amount <= 0) return false;
+        balance += amount;
+        transactionCount++;
+        return true;
+    }
+
+    public boolean withdraw(double amount, String enteredPin) {
+        if (!isValidOutflow(amount, enteredPin)) return false;
+        balance -= amount;
+        dailyOutflow += amount;
+        transactionCount++;
+        return true;
+    }
+
+    public boolean transfer(MoMoWallet recipient, double amount, String enteredPin) {
+        if (recipient == null || recipient == this || !isValidOutflow(amount, enteredPin)) return false;
+        balance -= amount;
+        dailyOutflow += amount;
+        recipient.balance += amount;
+        transactionCount++;
+        recipient.transactionCount++;
+        return true;
+    }
+
+    private boolean isValidOutflow(double amount, String enteredPin) {
+        return amount > 0 && pin.equals(enteredPin) && amount <= balance
+                && dailyOutflow + amount <= DAILY_LIMIT;
+    }
+
+    public boolean changePin(String currentPin, String newPin) {
+        if (!pin.equals(currentPin) || newPin == null || !newPin.matches("\\d{4}")) return false;
+        pin = newPin;
+        return true;
+    }
+
+    public int getTransactionCount() {
+        return transactionCount;
+    }
+
+    @Override
+    public String toString() {
+        return "MoMoWallet{owner='" + ownerName + "', phone='" + phoneNumber
+                + "', balance=" + balance + "}";
+    }
+}
