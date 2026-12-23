@@ -1,4 +1,4 @@
-// Name: Emmanuel Kwakye | Student ID: 22469001 | Question 1
+// Name: Papa Yaw Mensah Adonteng-KIssi | Student ID: 22453480 | Question 1
 
 public class WalletTest {
     public static void main(String[] args) {
